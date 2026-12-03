@@ -1,0 +1,602 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram name="Page-1" id="uWKjfdeuTyaKItCVDdbi">
+    <mxGraphModel dx="1648" dy="1117" grid="0" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="OnfGy49-yKEauh0l0MrO-231" value="Frame" parent="0" />
+        <mxCell id="OnfGy49-yKEauh0l0MrO-236" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=default;arcSize=3;" parent="OnfGy49-yKEauh0l0MrO-231" vertex="1">
+          <mxGeometry x="-15" y="-120" width="2180" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-234" value="&lt;b&gt;TERNIONVerse&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" parent="OnfGy49-yKEauh0l0MrO-231" vertex="1">
+          <mxGeometry x="1000" y="-145" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-296" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-231" vertex="1" connectable="0">
+          <mxGeometry x="1422" y="598" width="605" height="874.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-295" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry width="605" height="724.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-268" value="Key Feature of TERNION DigitalTwin" style="text;whiteSpace=wrap;fontStyle=1;fontSize=20;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="7.5" width="400" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-270" value="&lt;b&gt;TERNION FlowEditor&lt;/b&gt; provides a visual, code-free development environment with the following key features:" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="47.5" width="550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-271" value="&lt;p&gt;&lt;strong&gt;Web-based APIs for Server Interaction&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HTTP, MQTT, WebRCT, WebSocket, and OPC-UA protocols for secured server communication.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="89.5" width="550" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-272" value="&lt;p&gt;&lt;strong&gt;Engine Core&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Central processing unit managing data flows, hardware interaction, and core functionalities.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="149.5" width="550" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-273" value="&lt;p&gt;&lt;strong&gt;File Manager&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Facilitates management of project files within the FlowEditor.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="209.5" width="385" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-274" value="&lt;p&gt;&lt;strong&gt;Flow Manager&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Allows users to design and manage application flows visually.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="269.5" width="390" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-275" value="&lt;p&gt;&lt;strong&gt;Real-Time Visualization&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Enables monitoring and visualization of system processes and flows in real-time.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="329.5" width="495" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-276" value="&lt;p&gt;&lt;strong&gt;Flow-to-Code Transpiler&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Translates visual workflows into &lt;strong&gt;C Code&lt;/strong&gt; (GCC compatible) for execution on embedded&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="389.5" width="550" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-277" value="&lt;p&gt;&lt;strong&gt;Node Editor&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Allows intuitive node-based programming for logical workflows.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="449.5" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-278" value="&lt;p&gt;&lt;strong&gt;Web-Based Hardware Interaction APIs&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Interfaces for interacting with hardware devices:&lt;ul&gt;&lt;li&gt;Serial Communication&lt;/li&gt;&lt;li&gt;USB&lt;/li&gt;&lt;li&gt;WebHID&lt;/li&gt;&lt;li&gt;Bluetooth&lt;/li&gt;&lt;li&gt;WebXR (for extended reality applications)&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="509.5" width="330" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-279" value="&lt;p&gt;&lt;strong&gt;No-Code Application Building&lt;/strong&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Build functional, usable applications &lt;strong&gt;without writing a single line of code&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1">
+          <mxGeometry x="30" y="649.5" width="465" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-289" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-296" vertex="1" connectable="0">
+          <mxGeometry y="734.5" width="605" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-288" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-289" vertex="1">
+          <mxGeometry width="605" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-280" value="&lt;h3&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Use Case&lt;/font&gt;&lt;/h3&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-289" vertex="1">
+          <mxGeometry x="20" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-285" value="&lt;li style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Rapid prototyping of web-based applications.&lt;/li&gt;&lt;li style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Developing and visualizing embedded systems workflows.&lt;/li&gt;&lt;li style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Generating efficient C code for microcontrollers or low-level hardware.&lt;/li&gt;&lt;li style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Web-Based Hardware Interfacing and Interactions&lt;br style=&quot;forced-color-adjust: none;&quot;&gt;&lt;/li&gt;&lt;li style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Real-Time Data Visualization for Industrial Applications&lt;/li&gt;" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="OnfGy49-yKEauh0l0MrO-289" vertex="1">
+          <mxGeometry x="40" y="45" width="415" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-297" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-231" vertex="1" connectable="0">
+          <mxGeometry x="127" y="598" width="598" height="979.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-293" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry width="585" height="829.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-252" value="Key Feature of TERNION 3DVerse" style="text;whiteSpace=wrap;fontStyle=1;fontSize=20;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="13" y="7.5" width="400" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-240" value="&lt;p&gt;&lt;strong&gt;3D Model File Support&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ability to load and manage external 3D model files.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="94.5" width="335" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-241" value="&lt;p&gt;&lt;strong&gt;Model Loader&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Handles loading and importing 3D models into the engine.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="154.5" width="375" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-242" value="&lt;p&gt;&lt;strong&gt;Resource Manager&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Manages resources such as textures, meshes, and other assets efficiently.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="214.5" width="460" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-243" value="&lt;p&gt;&lt;strong&gt;Engine Core&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Centralized system that connects all subsystems and processes.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="274.5" width="410" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-244" value="&lt;p&gt;&lt;strong&gt;DOM Manipulator&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Enables integration and manipulation of the DOM for web-based environments.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="334.5" width="550" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-245" value="&lt;p&gt;&lt;strong&gt;Secured Data Exchanger&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ensures secure data transfer and communication.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="394.5" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-246" value="&lt;p&gt;&lt;strong&gt;Secured Data Exchanger&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ensures secure data transfer and communication.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="454.5" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-247" value="&lt;p&gt;&lt;strong&gt;Animation Engine&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Enables animation of 3D models and objects.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="514.5" width="305" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-248" value="&lt;p&gt;&lt;strong&gt;Graphics Engine&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Renders 3D graphics, ensuring smooth visual performance.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="574.5" width="380" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-249" value="&lt;p&gt;&lt;strong&gt;Physics Engine&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Simulates realistic physics interactions and behaviors.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="634.5" width="355" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-250" value="&lt;p&gt;&lt;strong&gt;Particle Engine&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Creates and manages particle effects for visual enhancements (e.g., smoke, fire, sparks).&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="694.5" width="550" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-251" value="&lt;p&gt;&lt;strong&gt;Application Programming Interface (APIs)&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Offers APIs to integrate, customize, and extend the engine&#39;s capabilities.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="48" y="754.5" width="450" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-267" value="&lt;strong&gt;TERNION 3DVerse&lt;/strong&gt; focuses on providing &lt;strong&gt;3D visualization, rendering, and simulation&lt;/strong&gt; capabilities for web-based applications." style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1">
+          <mxGeometry x="13" y="44.5" width="550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-292" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-297" vertex="1" connectable="0">
+          <mxGeometry y="834.5" width="585" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-286" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-292" vertex="1">
+          <mxGeometry y="5" width="585" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-281" value="&lt;h3&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Use Case&lt;/font&gt;&lt;/h3&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-292" vertex="1">
+          <mxGeometry x="13" width="352" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-282" value="&lt;li&gt;Web-Based 3D Product Configurators&lt;/li&gt;&lt;li&gt;Virtual Reality (VR) Educational Simulations&lt;/li&gt;&lt;li&gt;3D Interactive Game Development&lt;/li&gt;&lt;li&gt;Architectural Visualization and Design&lt;/li&gt;&lt;li&gt;Medical Visualization and Remote Surgery Simulation&lt;/li&gt;" style="text;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-292" vertex="1">
+          <mxGeometry x="48" y="50" width="322" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-298" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-231" vertex="1" connectable="0">
+          <mxGeometry x="769.5" y="598" width="615" height="1149.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-294" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry width="605" height="989.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-255" value="&lt;h3&gt;&lt;strong&gt;Secured Web-based Server Interaction APIs&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;The engine supports secure communication with servers using multiple protocols:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;HTTP&lt;/strong&gt;: Standard web communication protocol.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MQTT&lt;/strong&gt;: Lightweight messaging protocol for IoT.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WebRTC&lt;/strong&gt;: Real-time peer-to-peer communication.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WebSocket&lt;/strong&gt;: Full-duplex communication channel over a single TCP connection.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OPC-UA&lt;/strong&gt;: Industrial automation protocol for machine-to-machine communication.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="89.5" width="495" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-256" value="&lt;h3&gt;&lt;strong&gt;Engine Core&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Central processing unit that coordinates all modules and APIs.&lt;/li&gt;&lt;li&gt;Integrates interaction, motion, and hardware functionalities.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="249.5" width="395" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-257" value="&lt;h3&gt;&lt;strong&gt;Integration with TERNION 3DVerse&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;TERNION 3DVerse&lt;/strong&gt; is integrated to provide 3D visualization and simulation capabilities within the Digital Twin engine.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="329.5" width="550" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-259" value="&lt;h3&gt;&lt;strong&gt;Web-based Hardware Interaction APIs&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;The engine interacts with hardware components via web-based interfaces:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Serial&lt;/strong&gt;: For serial communication with devices.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;USB&lt;/strong&gt;: Supports USB-connected devices.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WebHID&lt;/strong&gt;: Enables interaction with HID (Human Interface Devices) like gamepads and keyboards.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Bluetooth&lt;/strong&gt;: Supports Bluetooth communication for wireless devices.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WebXR&lt;/strong&gt;: Allows virtual reality (VR) and augmented reality (AR) experiences.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="529.5" width="550" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-260" value="&lt;h3&gt;&lt;strong&gt;Machine and ROS Interaction APIs&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Machine Interaction APIs&lt;/strong&gt;: Allows control and monitoring of machines.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ROS Interaction APIs&lt;/strong&gt;: Connects and communicates with ROS (Robot Operating System) for robotic systems.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Machine Motion APIs&lt;/strong&gt;: Facilitates the management and simulation of machine movements.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="409.5" width="550" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-261" value="&lt;h3&gt;&lt;strong&gt;ROS Interaction Support&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Provides APIs to interact seamlessly with ROS for robotic operations.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="689.5" width="435" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-262" value="&lt;h3&gt;&lt;strong&gt;Real-time Connectivity&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Supports protocols like WebSocket, WebRTC, and MQTT for low-latency, real-time communication.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="749.5" width="550" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-263" value="&lt;h3&gt;&lt;strong&gt;Digital Twin Capabilities&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Combines simulation, real-time data, and visualization to replicate physical systems in the virtual environment.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="829.5" width="550" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-264" value="&lt;h3&gt;&lt;strong&gt;Connectivity to Machines and Sensors&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Interaction with industrial machines, hardware, and robotic systems for monitoring and control.&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="65" y="909.5" width="550" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-265" value="&lt;b&gt;TERNION DigitalTwin&lt;/b&gt; helps bring &lt;strong&gt;realistic 3D environments&lt;/strong&gt; to life for digital twins, simulations, and interactive web-based experiences." style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="45" y="50" width="555" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-266" value="Key Feature of TERNION DigitalTwin" style="text;whiteSpace=wrap;fontStyle=1;fontSize=20;" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1">
+          <mxGeometry x="45" y="12.5" width="400" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-290" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-298" vertex="1" connectable="0">
+          <mxGeometry y="999.5" width="605" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-287" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-290" vertex="1">
+          <mxGeometry y="5" width="605" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-283" value="&lt;li&gt;Industrial Automation and Monitoring&lt;/li&gt;&lt;li&gt;Robotic System Simulation and Control&lt;/li&gt;&lt;li&gt;Smart Factory and IoT Integration&lt;/li&gt;&lt;li&gt;Remote Machine and Sensor Monitoring&lt;/li&gt;&lt;li&gt;Real-time Virtual and Augmented Reality Training&lt;/li&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-290" vertex="1">
+          <mxGeometry x="60" y="55" width="325" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-284" value="&lt;h3&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Use Case&lt;/font&gt;&lt;/h3&gt;" style="text;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-290" vertex="1">
+          <mxGeometry x="25" width="310" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-1" value="TERNION 3DVerse" style="" parent="0" />
+        <mxCell id="OnfGy49-yKEauh0l0MrO-226" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;" parent="OnfGy49-yKEauh0l0MrO-1" vertex="1">
+          <mxGeometry x="2022" y="119.5" width="120" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-237" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-1" vertex="1" connectable="0">
+          <mxGeometry x="20" y="-60" width="694.5" height="551" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-2" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry y="185" width="120" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-3" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=3;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="140" width="535" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-4" value="3D Model File" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="12.5" y="275" width="95" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-5" value="Application Programming Interface (APIs)" style="rounded=1;whiteSpace=wrap;html=1;rotation=-90;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="542" y="217.5" width="265" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;curved=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-7" target="OnfGy49-yKEauh0l0MrO-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-7" value="Model Loader" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="180" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.794;exitY=-0.011;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;curved=0;exitPerimeter=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-10" target="OnfGy49-yKEauh0l0MrO-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.787;exitY=1.01;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;curved=0;exitPerimeter=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-10" target="OnfGy49-yKEauh0l0MrO-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-10" value="Engine Core" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="350" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=classic;startFill=1;curved=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-12" target="OnfGy49-yKEauh0l0MrO-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-12" value="Graphics&lt;br&gt;Engine" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="510" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-13" value="Physics&lt;br&gt;Engine" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="510" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=70;exitDy=35;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="OnfGy49-yKEauh0l0MrO-237" target="OnfGy49-yKEauh0l0MrO-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.589;entryY=-0.016;entryDx=0;entryDy=0;curved=0;entryPerimeter=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-17" target="OnfGy49-yKEauh0l0MrO-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=classic;startFill=1;curved=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-17" target="OnfGy49-yKEauh0l0MrO-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-17" value="Animation&lt;br&gt;Engine" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="510" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.161;entryY=1.005;entryDx=0;entryDy=0;startArrow=classic;startFill=1;curved=0;entryPerimeter=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-19" target="OnfGy49-yKEauh0l0MrO-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-19" value="Resource&lt;br&gt;Manager" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="180" y="295" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;curved=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-21" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="271" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-21" value="Particle&lt;br&gt;Engine" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="510" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.161;entryY=-0.023;entryDx=0;entryDy=0;curved=0;entryPerimeter=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-23" target="OnfGy49-yKEauh0l0MrO-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-23" value="Secured&lt;br&gt;Data Exchanger" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="180" y="125" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-24" value="DOM Manipulator" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="180" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-25" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;strokeWidth=1;align=center;outlineConnect=0;dashed=0;outlineConnect=0;shape=mxgraph.aws3d.dynamoDb;fillColor=#ECECEC;strokeColor=#5E5E5E;aspect=fixed;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="30" y="205" width="60.5" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-27" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="271" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-27" value="GUI Engine" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="180" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-28" value="TERNION 3DVerse" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="338" y="3" width="160" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=0;" parent="OnfGy49-yKEauh0l0MrO-237" source="OnfGy49-yKEauh0l0MrO-24" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="209" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VWDHc93rkW3FYVtWwLeN-2" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;Visualize and Interact in Virtual 3D World&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="305" y="446" width="199" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="VWDHc93rkW3FYVtWwLeN-3" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" parent="OnfGy49-yKEauh0l0MrO-237" vertex="1">
+          <mxGeometry x="29" y="320" width="61.98" height="69.64" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-31" value="TERNION DigitalTwin" parent="0" />
+        <mxCell id="OnfGy49-yKEauh0l0MrO-238" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-31" vertex="1" connectable="0">
+          <mxGeometry x="800" y="-60" width="535" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-163" value="TERNION DigitalTwin" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="191" y="3" width="175" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-164" value="Web-based Hardware Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="27.5" y="347" width="480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-165" value="Serial" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="41.25" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-166" value="USB" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="134.5" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-167" value="Bluetooth" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="320.5" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-168" value="Secured Web-based Server Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="27.5" y="77" width="480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-169" value="WebXR" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="413.75" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-170" value="HTTP" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="41.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-171" value="MQTT" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="135.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-172" value="WebRCT" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="228.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-173" value="WebSocket" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="322.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-174" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-176" target="OnfGy49-yKEauh0l0MrO-190" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-175" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-176" target="OnfGy49-yKEauh0l0MrO-189" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-176" value="Engine Core" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="207.5" y="212" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-177" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1" connectable="0">
+          <mxGeometry x="27.5" y="162" width="131" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-178" value="" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;arcSize=18;dashed=1;" parent="OnfGy49-yKEauh0l0MrO-177" vertex="1">
+          <mxGeometry width="131" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-179" value="TERNION&lt;br&gt;3DVerse" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-177" vertex="1">
+          <mxGeometry x="5" y="5" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-180" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-178" target="OnfGy49-yKEauh0l0MrO-176" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="153.5" y="243" as="sourcePoint" />
+            <mxPoint x="191.5" y="298" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-181" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-176" target="OnfGy49-yKEauh0l0MrO-164" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="149.5" y="243" as="sourcePoint" />
+            <mxPoint x="196.5" y="243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-182" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-168" target="OnfGy49-yKEauh0l0MrO-176" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="267.29999999999995" y="137" as="sourcePoint" />
+            <mxPoint x="267.29999999999995" y="212" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-183" value="ROS&lt;br&gt;Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="386.5" y="212" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-184" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-176" target="OnfGy49-yKEauh0l0MrO-183" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="328.5" y="241.82999999999998" as="sourcePoint" />
+            <mxPoint x="368.5" y="241.82999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-185" value="OPC-UA" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="413.75" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-186" value="WebHID" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="227.5" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-187" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-188" target="OnfGy49-yKEauh0l0MrO-176" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-188" value="ROS&lt;br&gt;Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="32.5" y="262" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-189" value="Machine&lt;br&gt;Motion APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="386.5" y="287" width="121" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-190" value="Machine &lt;br&gt;Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="386.5" y="152" width="121" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-191" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry width="535" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-192" value="TERNION DigitalTwin" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="192" y="3" width="175" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-193" value="Web-based Hardware Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="27.5" y="347" width="480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-194" value="Serial" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="41.25" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-195" value="USB" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="134.5" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-196" value="Bluetooth" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="320.5" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-197" value="Secured Web-based Server Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="27.5" y="77" width="480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-198" value="WebXR" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="413.75" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-199" value="HTTP" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="41.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-200" value="MQTT" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="135.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-201" value="WebRCT" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="228.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-202" value="WebSocket" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="322.25" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-203" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-205" target="OnfGy49-yKEauh0l0MrO-219" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-204" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-205" target="OnfGy49-yKEauh0l0MrO-218" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-205" value="Engine Core" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="207.5" y="212" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-206" value="" style="group" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1" connectable="0">
+          <mxGeometry x="27.5" y="162" width="131" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-207" value="" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;arcSize=18;dashed=1;" parent="OnfGy49-yKEauh0l0MrO-206" vertex="1">
+          <mxGeometry width="131" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-208" value="TERNION&lt;br&gt;3DVerse" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-206" vertex="1">
+          <mxGeometry x="5" y="5" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-209" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-207" target="OnfGy49-yKEauh0l0MrO-205" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="153.5" y="243" as="sourcePoint" />
+            <mxPoint x="191.5" y="298" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-210" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-205" target="OnfGy49-yKEauh0l0MrO-193" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="149.5" y="243" as="sourcePoint" />
+            <mxPoint x="196.5" y="243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-211" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-197" target="OnfGy49-yKEauh0l0MrO-205" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="267.29999999999995" y="137" as="sourcePoint" />
+            <mxPoint x="267.29999999999995" y="212" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-212" value="ROS&lt;br&gt;Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="386.5" y="212" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-213" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-205" target="OnfGy49-yKEauh0l0MrO-212" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="328.5" y="241.82999999999998" as="sourcePoint" />
+            <mxPoint x="368.5" y="241.82999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-214" value="OPC-UA" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="413.75" y="47" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-215" value="WebHID" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="227.5" y="397" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-216" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-238" source="OnfGy49-yKEauh0l0MrO-217" target="OnfGy49-yKEauh0l0MrO-205" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-217" value="ROS&lt;br&gt;Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="32.5" y="262" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-218" value="Machine&lt;br&gt;Motion APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="386.5" y="287" width="121" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-219" value="Machine &lt;br&gt;Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="386.5" y="152" width="121" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-220" value="Connecting Your Imaginary to the Reality" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=0;fontSize=10;" parent="OnfGy49-yKEauh0l0MrO-238" vertex="1">
+          <mxGeometry x="175" y="445" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-69" value="TERNION FlowEditor" parent="0" />
+        <mxCell id="OnfGy49-yKEauh0l0MrO-137" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fillColor=default;" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1442" y="-60" width="535" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-138" value="TERNION FlowEditor" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1633" y="-57" width="175" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-139" value="Web-based Hardware Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1469.5" y="287" width="480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-140" value="Serial" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1483.25" y="337" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-141" value="USB" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1576.5" y="337" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-142" value="Bluetooth" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1762.5" y="337" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-143" value="Secured Web-based Server Interaction APIs" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1469.5" y="17" width="480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-144" value="WebXR" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1855.75" y="337" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-145" value="HTTP" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1483.25" y="-13" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-146" value="MQTT" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1577.25" y="-13" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-147" value="WebRCT" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1670.25" y="-13" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-148" value="WebSocket" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1764.25" y="-13" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-149" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-151" target="OnfGy49-yKEauh0l0MrO-160" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1828.5" y="114.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-150" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-151" target="OnfGy49-yKEauh0l0MrO-161" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1828.5" y="249.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-225" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-151" target="OnfGy49-yKEauh0l0MrO-224" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-151" value="Engine Core" style="rounded=1;whiteSpace=wrap;html=1;" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1649.5" y="152" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-152" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=0;" parent="OnfGy49-yKEauh0l0MrO-69" target="OnfGy49-yKEauh0l0MrO-151" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1600.5" y="137" as="sourcePoint" />
+            <mxPoint x="1633.5" y="238" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-153" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-151" target="OnfGy49-yKEauh0l0MrO-139" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1591.5" y="183" as="sourcePoint" />
+            <mxPoint x="1638.5" y="183" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-154" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-143" target="OnfGy49-yKEauh0l0MrO-151" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1709.3" y="77" as="sourcePoint" />
+            <mxPoint x="1709.3" y="152" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-155" value="OPC-UA" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1855.75" y="-13" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-156" value="WebHID" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1669.5" y="337" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-157" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;curved=0;startArrow=classic;startFill=1;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-158" target="OnfGy49-yKEauh0l0MrO-151" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-158" value="File Manager" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1474.5" y="202" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-159" value="Flow Manager" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1474.5" y="107" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-160" value="Real-time&lt;br&gt;Visualization" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1832" y="95" width="121" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-161" value="Node Editor" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1832" y="225" width="121" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-221" value="Build Usable Applications Without a Single Line of Code" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=0;fontSize=10;" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1587" y="385" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-230" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="OnfGy49-yKEauh0l0MrO-69" source="OnfGy49-yKEauh0l0MrO-224" target="OnfGy49-yKEauh0l0MrO-226" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-224" value="Flow-to-Code&lt;br&gt;Transpiler" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="1832" y="152" width="121" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-227" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.gear;" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="2058.5" y="146.5" width="53" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-228" value="C Code (GCC)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="OnfGy49-yKEauh0l0MrO-69" vertex="1">
+          <mxGeometry x="2035" y="200.5" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OnfGy49-yKEauh0l0MrO-223" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" parent="OnfGy49-yKEauh0l0MrO-69" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="710" y="-8" as="sourcePoint" />
+            <mxPoint x="782" y="104" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="745" y="15" />
+              <mxPoint x="745" y="85" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

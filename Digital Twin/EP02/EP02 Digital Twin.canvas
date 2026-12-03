@@ -121,6 +121,38 @@
       "color": "2"
     },
     {
+      "id": "49081232e21cae91",
+      "type": "text",
+      "text": "อธิบายพร้อมตัวอย่าง\n\n1. ตัวอย่างการออกแบบ Product\n2. ตัวอย่างการออกแบบ PCB\n3. ตัวอย่างการจำลองการทำงาน",
+      "styleAttributes": {},
+      "x": 700,
+      "y": 600,
+      "width": 620,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "a79327ab8bf7c8f1",
+      "type": "text",
+      "text": "**A3**\nอธิบายมุมมองส่วนตัวยกตัวอย่างการออกแบบ product, PCB และ ทดสอบใช้งานก่อนสั่งผลิต นำเข้าสู่",
+      "styleAttributes": {},
+      "x": 260,
+      "y": 608,
+      "width": 340,
+      "height": 184,
+      "color": "5"
+    },
+    {
+      "id": "6f8458a3f59882ab",
+      "type": "text",
+      "text": "EP04: Interactive",
+      "styleAttributes": {},
+      "x": -177,
+      "y": 2020,
+      "width": 315,
+      "height": 65
+    },
+    {
       "id": "104cf95415262307",
       "type": "text",
       "text": "อธิบายพร้อมตัวอย่าง\n\n1. 3D Modeling Tools\n2. Graphics Engines\n3. Physics Engines",
@@ -176,39 +208,6 @@
       "color": "#ffffff"
     },
     {
-      "id": "49081232e21cae91",
-      "type": "text",
-      "text": "อธิบายพร้อมตัวอย่าง\n\n1. ตัวอย่างการออกแบบ Product\n2. ตัวอย่างการออกแบบ PCB\n3. ตัวอย่างการจำลองการทำงาน",
-      "styleAttributes": {},
-      "x": 700,
-      "y": 600,
-      "width": 620,
-      "height": 200,
-      "color": "5"
-    },
-    {
-      "id": "a79327ab8bf7c8f1",
-      "type": "text",
-      "text": "**A3**\nอธิบายมุมมองส่วนตัวยกตัวอย่างการออกแบบ product, PCB และ ทดสอบใช้งานก่อนสั่งผลิต นำเข้าสู่",
-      "styleAttributes": {},
-      "x": 260,
-      "y": 608,
-      "width": 340,
-      "height": 184,
-      "color": "5"
-    },
-    {
-      "id": "f138ecc6df0f6dbe",
-      "type": "text",
-      "text": "**A5**\nอธิบายขั้นตอนตอนต่าง ๆ เครื่องมือทที่ใช้ หลักการใช้งานเครื่องมือ",
-      "styleAttributes": {},
-      "x": 260,
-      "y": 1446,
-      "width": 340,
-      "height": 184,
-      "color": "5"
-    },
-    {
       "id": "1f57978b14f2b873",
       "type": "text",
       "text": "**Q5**\nขั้นตอนการสร้าง UI แบบสามมิติ และ User InterAction มีขั้นตอนอะไรบ้าง",
@@ -216,13 +215,13 @@
       "x": -200,
       "y": 1450,
       "width": 360,
-      "height": 180,
+      "height": 110,
       "color": "5"
     },
     {
       "id": "296df0d377e3f11e",
       "type": "text",
-      "text": "ชักนำให้ตอนถัดไป เกี่ยวกัับ IoT, Realtime data, etc.",
+      "text": "ชักนำให้ตอนถัดไป เกี่ยวกับ IoT, Realtime data, etc.",
       "styleAttributes": {},
       "x": -200,
       "y": 1720,
@@ -241,14 +240,15 @@
       "height": 60
     },
     {
-      "id": "6f8458a3f59882ab",
+      "id": "f138ecc6df0f6dbe",
       "type": "text",
-      "text": "EP04: Interactive",
+      "text": "**A5**\nอธิบายขั้นตอนตอนต่าง ๆ เครื่องมือทที่ใช้ หลักการใช้งานเครื่องมือ",
       "styleAttributes": {},
-      "x": -177,
-      "y": 2020,
-      "width": 315,
-      "height": 65
+      "x": 260,
+      "y": 1413,
+      "width": 340,
+      "height": 184,
+      "color": "5"
     }
   ],
   "edges": [
